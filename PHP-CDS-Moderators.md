@@ -1,0 +1,20 @@
+Moderators in this repositories do not represent any authority. Their job is to:
+
+1. create new issues where necessary to prevent too big threads.
+2. flag issues with the correct label so people can better search for votes/RFCs.
+3. make sure issue titles are correctly set (`[RFC]` as prefix for RFCs for example).
+4. act as moderator, so discussions don't escalate and the whole discussion is on a human level, where any participant respect each other. 
+5. conciliate between parties.
+6. Summarise votes, link duplicates and hold the repository in a clean state.
+7. close and lock issues where offtopic messages dominate the discussion, open a appropriate new issue with that new topic and link to it.
+
+It's forbidden in any case to:
+
+1. edit messages from other people (except to add formatting like markdown syntax highlighting).
+2. close issues (except when the issue is completely abandoned over one month).
+3. lock issues (except when a) obvious spam is given, b) the issues is closed and offtopic messages appear).
+4. merge pull requests.
+
+Please note:
+
+Moderator do not have any special right nor special vote right. When they have a opinions about a RFC it does not have more weight than others.
