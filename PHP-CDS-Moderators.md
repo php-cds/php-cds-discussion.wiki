@@ -12,9 +12,9 @@ It's forbidden in any case to:
 
 1. edit messages from other people (except to add formatting like markdown syntax highlighting).
 2. close issues (except when the issue is completely abandoned over one month).
-3. lock issues (except when a) obvious spam is given, b) the issues is closed and offtopic messages appear).
+3. lock issues (except when a) obvious spam is given, b) the issue is closed and offtopic messages appear).
 4. merge pull requests.
 
 Please note:
 
-Moderator do not have any special right nor special vote right. When they have a opinions about a RFC it does not have more weight than others.
+Moderator do not have any special right nor special vote right. When they have a opinion about a RFC it does not have more weight than others.
